@@ -1,5 +1,7 @@
 # ML Assignment 2 – Wine Quality Classification
 
+**Live app:** [https://ml-assignment-2-teih7s3kgvxa2qff3qmben.streamlit.app/](https://ml-assignment-2-teih7s3kgvxa2qff3qmben.streamlit.app/)
+
 ## a. Problem statement
 
 Predict the **quality** of red wine (ordinal score from 3 to 8) from physicochemical measurements. This is a **multi-class classification** task: given 12 input features (acidity, sugars, sulfur dioxide, density, pH, sulphates, alcohol, and a derived total acidity feature), the goal is to classify each sample into one of the quality classes. The solution implements six classifiers, evaluates them with standard metrics, and provides an interactive Streamlit app for uploading test data and comparing models.
